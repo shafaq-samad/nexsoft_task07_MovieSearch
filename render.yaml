@@ -2,7 +2,7 @@ services:
   - type: web
     name: movie-api
     runtime: node
-    startCommand: node dist/server.cjs
+    startCommand: node dist/server.mjs
     buildCommand: npm install && npm run build:backend
     envVars:
       - key: OMDB_API_KEY
